@@ -1,9 +1,13 @@
 {
   "required": true,
   "package": "com.example.addon.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": [
-    "ExampleMixin"
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ExampleMixin",
+    "MixinGameRenderer",
+    "MixinLivingEntity",
+    "MixinPlayerEntity",
+    "MixinPlayerListEntry"
   ],
   "injectors": {
     "defaultRequire": 1

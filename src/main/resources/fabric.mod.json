@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "id": "addon-template",
+  "id": "zetrox",
   "version": "${version}",
-  "name": "Addon Template",
-  "description": "An addon template for Meteor Client addons.",
+  "name": "Zetrox",
+  "description": "Zetrox Addon for every Server",
   "authors": [
-    "seasnail"
+    "ItzAdr1x"
   ],
   "contact": {
-    "sources": "https://github.com/MeteorDevelopment/meteor-addon-template"
+    "sources": "https://github.com/ItzAdr1x/Zetrox-Addon"
   },
-  "icon": "assets/template/icon.png",
+  "icon": "assets/zetrox/icon.png",
   "environment": "client",
   "entrypoints": {
     "meteor": [
